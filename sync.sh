@@ -1,0 +1,1 @@
+rsync -avz -e ssh insituholo@192.168.11.50:/home/insituholo/Documents/repos/arcticprevsoft/251203/00_img/ ./251203/00_img/
